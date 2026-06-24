@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>How to Make an App with AI — a guide for Jill</title>
+<meta name="description" content="From a blank screen to a real app on the internet. No experience needed. Free." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <span class="brand">How to Make an App with AI</span>
+    <div class="progress">
+      <span class="progress-label"><strong id="count">0</strong>&nbsp;/&nbsp;<span id="total">9</span> done</span>
+      <div class="progress-track"><div class="progress-bar" id="bar"></div></div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="kicker">A guide for Jill · No experience needed</p>
+    <h1>You have the idea.<br />Let's put it on&nbsp;the&nbsp;internet.</h1>
+    <p class="lede">This takes you from a blank screen to a real, live app — step by step. An AI writes the code. You just describe what you want.</p>
+
+    <figure class="hero-fig">
+      <svg viewBox="0 0 520 300" role="img" aria-label="A browser window showing a live app link">
+        <rect x="8" y="8" width="504" height="284" rx="10" fill="none" stroke="currentColor" stroke-width="2"/>
+        <line x1="8" y1="52" x2="512" y2="52" stroke="currentColor" stroke-width="2"/>
+        <circle cx="34" cy="30" r="5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="54" cy="30" r="5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="74" cy="30" r="5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <rect x="110" y="20" width="370" height="20" rx="10" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="126" cy="30" r="4" fill="#1f9d55"/>
+        <text x="140" y="35" class="svg-mono">your-app.vercel.app</text>
+        <rect x="40" y="86" width="220" height="22" class="svg-accent-fill"/>
+        <rect x="40" y="124" width="320" height="10" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <rect x="40" y="146" width="280" height="10" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <rect x="40" y="190" width="120" height="34" rx="17" class="svg-accent-fill"/>
+        <rect x="320" y="86" width="160" height="138" rx="6" fill="none" stroke="currentColor" stroke-width="2"/>
+        <line x1="320" y1="155" x2="480" y2="155" stroke="currentColor" stroke-width="2"/>
+      </svg>
+    </figure>
+
+    <ul class="facts">
+      <li><strong>9</strong> steps</li>
+      <li><strong>~ an afternoon</strong></li>
+      <li><strong>$0</strong> — all free</li>
+    </ul>
+
+    <div class="os-pick">
+      <span class="os-pick-label">Pick your computer</span>
+      <div class="os-toggle" role="group" aria-label="Choose your operating system">
+        <button class="os-btn" data-os="mac" aria-pressed="true">Mac</button>
+        <button class="os-btn" data-os="win" aria-pressed="false">Windows</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="rule"></div>
+
+  <!-- STEP 01 -->
+  <article class="step" id="step-1">
+    <div class="step-num">01</div>
+    <div class="step-body">
+      <p class="step-kicker">Set up</p>
+      <h2>Make your 3 free accounts</h2>
+      <ol class="do">
+        <li>Go to <b>github.com</b> → <b>Sign up</b>.</li>
+        <li>Go to <b>vercel.com</b> → <b>Continue with GitHub</b>.</li>
+        <li>Go to <b>cursor.com</b> → <b>Download</b> (we install it next).</li>
+      </ol>
+      <p class="tip">Tip: use the same email for all three.</p>
+      <label class="step-check"><input type="checkbox" id="c1" /><span>I made all 3 accounts</span></label>
+    </div>
+    <figure class="step-fig">
+      <svg viewBox="0 0 260 220" role="img" aria-label="Three account cards: GitHub, Vercel, Cursor">
+        <rect x="20" y="14" width="220" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="48" cy="40" r="14" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="48" cy="40" r="4" fill="currentColor"/>
+        <text x="78" y="45" class="svg-label">GitHub</text>
+        <rect x="20" y="84" width="220" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M48 100 l14 24 h-28 z" class="svg-ink-fill"/>
+        <text x="78" y="115" class="svg-label">Vercel</text>
+        <rect x="20" y="154" width="220" height="52" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M40 168 l18 12 l-18 12 z" class="svg-accent-fill"/>
+        <text x="78" y="185" class="svg-label">Cursor</text>
+      </svg>
+      <figcaption>Fig. 01 — Your free toolkit</figcaption>
+    </figure>
+  </article>
+
+  <div class="rule"></div>
+
+  <!-- STEP 02 -->
+  <article class="step" id="step-2">
+    <div class="step-num">02</div>
+    <div class="step-body">
+      <p class="step-kicker">Install</p>
+      <h2>Install Cursor</h2>
+      <p class="sub">This is the app that writes code for you.</p>
+      <ol class="do">
+        <li>Open the file you just downloaded.</li>
+        <li><span class="mac">Drag <b>Cursor</b> into your <b>Applications</b> folder, then open it.</span><span class="win">Click through the installer: <b>Next → Next → Finish</b>, then open it.</span></li>
+        <li>Sign in with your account from Step 1.</li>
+      </ol>
+      <label class="step-check"><input type="checkbox" id="c2" /><span>Cursor is open on my screen</span></label>
+    </div>
+    <figure class="step-fig">
+      <svg viewBox="0 0 260 220" role="img" aria-label="Installing an app">
+        <rect x="30" y="20" width="200" height="150" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M130 56 v54 m0 0 l-22 -22 m22 22 l22 -22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <rect x="86" y="128" width="88" height="22" rx="11" class="svg-accent-fill"/>
+        <line x1="30" y1="188" x2="230" y2="188" stroke="currentColor" stroke-width="2"/>
+        <line x1="30" y1="202" x2="160" y2="202" stroke="currentColor" stroke-width="2"/>
+      </svg>
+      <figcaption>Fig. 02 — Download &amp; open</figcaption>
+    </figure>
+  </article>
+
+  <div class="rule"></div>
+
+  <!-- STEP 03 -->
+  <article class="step" id="step-3">
+    <div class="step-num">03</div>
+    <div class="step-body">
+      <p class="step-kicker">Install</p>
+      <h2>Install Node.js</h2>
+      <p class="sub">The engine that runs your app. One click.</p>
+      <ol class="do">
+        <li>Go to <b>nodejs.org</b>.</li>
+        <li>Click the big green <b>LTS</b> button to download.</li>
+        <li><span class="mac">Open the <b>.pkg</b> → <b>Continue → Install</b>.</span><span class="win">Open the installer → <b>Next → Install</b>.</span></li>
+      </ol>
+      <p class="tip">Nothing visible happens after. That's normal.</p>
+      <label class="step-check"><input type="checkbox" id="c3" /><span>Node is installed</span></label>
+    </div>
+    <figure class="step-fig">
+      <svg viewBox="0 0 260 220" role="img" aria-label="Node.js engine">
+        <path d="M130 28 l86 50 v84 l-86 50 l-86 -50 v-84 z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M112 92 v60 m0 -60 l36 60 m0 -60 v60" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="130" cy="120" r="6" class="svg-accent-fill"/>
+      </svg>
+      <figcaption>Fig. 03 — The engine</figcaption>
+    </figure>
+  </article>
+
+  <div class="rule"></div>
+
+  <!-- STEP 04 -->
+  <article class="step" id="step-4">
+    <div class="step-num">04</div>
+    <div class="step-body">
+      <p class="step-kicker">Build</p>
+      <h2>Describe your app</h2>
+      <ol class="do">
+        <li>In Cursor: <b>File → Open Folder</b> → make a new empty folder (e.g. <b>my-app</b>).</li>
+        <li>Open the <b>AI chat</b> panel on the right.</li>
+        <li>Type your idea in plain English. Example:<br /><span class="quote">"Build a simple website where people can ___ . Use Next.js."</span></li>
+        <li>Say <b>Accept</b> / <b>Yes</b> when it asks.</li>
+      </ol>
+      <p class="tip">Be simple. You can change anything later.</p>
+      <label class="step-check"><input type="checkbox" id="c4" /><span>Cursor wrote my first version</span></label>
+    </div>
+    <figure class="step-fig">
+      <svg viewBox="0 0 260 220" role="img" aria-label="Chatting with the AI">
+        <rect x="24" y="30" width="150" height="40" rx="10" fill="none" stroke="currentColor" stroke-width="2"/>
+        <line x1="40" y1="46" x2="150" y2="46" stroke="currentColor" stroke-width="2"/>
+        <line x1="40" y1="56" x2="120" y2="56" stroke="currentColor" stroke-width="2"/>
+        <rect x="86" y="92" width="150" height="40" rx="10" class="svg-accent-fill"/>
+        <path d="M214 40 l6 14 l14 6 l-14 6 l-6 14 l-6 -14 l-14 -6 l14 -6 z" class="svg-ink-fill"/>
+        <rect x="24" y="158" width="212" height="34" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+        <text x="38" y="180" class="svg-mono">describe your idea…</text>
+      </svg>
+      <figcaption>Fig. 04 — Just talk to it</figcaption>
+    </figure>
+  </article>
+
+  <div class="rule"></div>
+
+  <!-- STEP 05 -->
+  <article class="step" id="step-5">
+    <div class="step-num">05</div>
+    <div class="step-body">
+      <p class="step-kicker">Build</p>
+      <h2>See it run</h2>
+      <ol class="do">
+        <li>In the chat, ask: <span class="quote">"How do I run this?"</span></li>
+        <li>A link like <b>localhost:3000</b> appears. Click it.</li>
+        <li>Your app opens in your browser. That's <b>yours</b>.</li>
+      </ol>
+      <label class="step-check"><input type="checkbox" id="c5" /><span>I saw my app in the browser</span></label>
+    </div>
+    <figure class="step-fig">
+      <svg viewBox="0 0 260 220" role="img" aria-label="App running on localhost">
+        <rect x="20" y="26" width="220" height="160" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+        <line x1="20" y1="58" x2="240" y2="58" stroke="currentColor" stroke-width="2"/>
+        <rect x="34" y="38" width="120" height="14" rx="7" fill="none" stroke="currentColor" stroke-width="2"/>
+        <text x="44" y="49" class="svg-mono">localhost:3000</text>
+        <rect x="44" y="78" width="100" height="16" class="svg-accent-fill"/>
+        <rect x="44" y="108" width="160" height="9" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
+        <rect x="44" y="126" width="140" height="9" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
+        <rect x="44" y="152" width="70" height="22" rx="11" class="svg-ink-fill"/>
+      </svg>
+      <figcaption>Fig. 05 — Live on your machine</figcaption>
+    </figure>
+  </article>
+
+  <div class="rule"></div>
+
+  <!-- STEP 06 -->
+  <article class="step" id="step-6">
+    <div class="step-num">06</div>
+    <div class="step-body">
+      <p class="step-kicker">Build</p>
+      <h2>Ask for changes</h2>
+      <p class="sub">This is the fun part.</p>
+      <ol class="do">
+        <li>Don't like a color, the text, the layout? Just ask in the chat.</li>
+        <li>Example: <span class="quote">"Make the background black and the title bigger."</span></li>
+        <li>Refresh your browser to see it.</li>
+        <li>Repeat until it feels right.</li>
+      </ol>
+      <label class="step-check"><input type="checkbox" id="c6" /><span>I made at least one change myself</span></label>
+    </div>
+    <figure class="step-fig">
+      <svg viewBox="0 0 260 220" role="img" aria-label="Editing and refreshing">
+        <rect x="30" y="40" width="90" height="120" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+        <rect x="44" y="58" width="50" height="10" class="svg-ink-fill"/>
+        <rect x="44" y="78" width="62" height="8" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M132 100 h36 m0 0 l-12 -12 m12 12 l-12 12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <rect x="178" y="40" width="52" height="120" rx="8" class="svg-accent-fill"/>
+        <rect x="190" y="58" width="28" height="10" fill="#fff"/>
+        <rect x="190" y="78" width="34" height="8" rx="4" fill="#fff"/>
+      </svg>
+      <figcaption>Fig. 06 — Ask → refresh → repeat</figcaption>
+    </figure>
+  </article>
+
+  <div class="rule"></div>
+
+  <!-- STEP 07 -->
+  <article class="step" id="step-7">
+    <div class="step-num">07</div>
+    <div class="step-body">
+      <p class="step-kicker">Save</p>
+      <h2>Save it to GitHub</h2>
+      <ol class="do">
+        <li>In Cursor, click the <b>Source Control</b> icon (branch shape) on the left.</li>
+        <li>Type a short message like <b>"first version"</b> → <b>Commit</b>.</li>
+        <li>Click <b>Publish to GitHub</b> → choose Public or Private.</li>
+      </ol>
+      <p class="tip">Your code is now safely backed up online.</p>
+      <label class="step-check"><input type="checkbox" id="c7" /><span>My code is on GitHub</span></label>
+    </div>
+    <figure class="step-fig">
+      <svg viewBox="0 0 260 220" role="img" aria-label="Saving to GitHub">
+        <circle cx="70" cy="50" r="12" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="70" cy="120" r="12" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="150" cy="120" r="12" class="svg-accent-fill"/>
+        <line x1="70" y1="62" x2="70" y2="108" stroke="currentColor" stroke-width="2"/>
+        <path d="M82 120 h56" fill="none" stroke="currentColor" stroke-width="2"/>
+        <rect x="40" y="158" width="180" height="34" rx="17" class="svg-ink-fill"/>
+        <text x="130" y="180" class="svg-btn" text-anchor="middle">Publish to GitHub</text>
+      </svg>
+      <figcaption>Fig. 07 — Commit &amp; publish</figcaption>
+    </figure>
+  </article>
+
+  <div class="rule"></div>
+
+  <!-- STEP 08 -->
+  <article class="step" id="step-8">
+    <div class="step-num">08</div>
+    <div class="step-body">
+      <p class="step-kicker">Deploy</p>
+      <h2>Put it online with Vercel</h2>
+      <ol class="do">
+        <li>Go to <b>vercel.com</b> → <b>Add New → Project</b>.</li>
+        <li>Find your app in the list → <b>Import</b>.</li>
+        <li>Click <b>Deploy</b>. Wait about a minute.</li>
+        <li>You get a live link. 🎉</li>
+      </ol>
+      <label class="step-check"><input type="checkbox" id="c8" /><span>My app is live on the internet</span></label>
+    </div>
+    <figure class="step-fig">
+      <svg viewBox="0 0 260 220" role="img" aria-label="Deploying to Vercel">
+        <path d="M130 40 l44 76 h-88 z" class="svg-ink-fill"/>
+        <rect x="60" y="138" width="140" height="34" rx="17" class="svg-accent-fill"/>
+        <text x="130" y="160" class="svg-btn" text-anchor="middle" fill="#fff">Deploy</text>
+        <circle cx="130" cy="120" r="3" fill="#fff"/>
+      </svg>
+      <figcaption>Fig. 08 — One click, you're live</figcaption>
+    </figure>
+  </article>
+
+  <div class="rule"></div>
+
+  <!-- STEP 09 -->
+  <article class="step" id="step-9">
+    <div class="step-num">09</div>
+    <div class="step-body">
+      <p class="step-kicker">Done</p>
+      <h2>Share your link</h2>
+      <ol class="do">
+        <li>Copy your <b>your-app.vercel.app</b> link.</li>
+        <li>Text it to a friend — it works on their phone too.</li>
+        <li>Keep improving: change it in Cursor → <b>Commit → Push</b>. Vercel updates the live site automatically.</li>
+      </ol>
+      <label class="step-check"><input type="checkbox" id="c9" /><span>I shared my link</span></label>
+    </div>
+    <figure class="step-fig">
+      <svg viewBox="0 0 260 220" role="img" aria-label="Sharing your link">
+        <rect x="34" y="86" width="150" height="34" rx="17" fill="none" stroke="currentColor" stroke-width="2"/>
+        <text x="50" y="108" class="svg-mono">your-app.vercel.app</text>
+        <circle cx="206" cy="60" r="12" class="svg-accent-fill"/>
+        <circle cx="206" cy="146" r="12" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="160" cy="103" r="12" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M196 66 l-26 30 m26 44 l-26 -30" fill="none" stroke="currentColor" stroke-width="2"/>
+      </svg>
+      <figcaption>Fig. 09 — Out into the world</figcaption>
+    </figure>
+  </article>
+
+  <div class="rule"></div>
+
+  <section class="outro" id="finish">
+    <p class="kicker">The finish line</p>
+    <h2 class="outro-title">You built an app, Jill.</h2>
+    <p class="lede">From an idea in your head to a link anyone can open. That's the whole game — and now you can do it again, any time.</p>
+    <p class="stuck"><b>Stuck on any step?</b> The Cursor chat is your tutor too. Paste the error or just ask "what do I do now?"</p>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>Made for Jill · everything here is free</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,1 +1,1 @@
-# Jills Plan of Action
+# How to Make an App with AI

@@ -329,5 +329,7 @@ body.all-done .outro-title { color: var(--accent); }
   .brand { font-size: 13px; max-width: 46%; }
   .hero { padding: 52px 0 44px; }
   .step { grid-template-columns: 48px 1fr; }
-  .facts li { min-width: 90px; }
+  .facts { flex-direction: column; }
+  .facts li { flex: none; width: 100%; min-width: 0; padding: 14px 0; }
+  .facts li + li { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }
 }
